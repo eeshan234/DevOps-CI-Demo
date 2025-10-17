@@ -1,5 +1,5 @@
 def greet():
-    print("Hello CI")
+    print("Hello Continuous Integration!")
 
 if __name__ == "__main__":
     greet()
